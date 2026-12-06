@@ -30,7 +30,7 @@
 - **[보틀픽](https://bottlepick.co.kr)** — 국내 프리몰드 화장품 용기를 비교하고, 사진이나 키워드로 비슷한 용기를 찾아 주는 AI 이미지 검색 사이트 (비상업 베타)
 - **몽실봇** — 코디세이 4주 해커톤에서 만드는 걷는 AI 펫로봇
 
-### 📂 코디세이 실습 레포
+### 📂 코디세이 실습 레포지토리
 
 - [E1 도커 실습](https://github.com/datecoco/E1-docker-practice)
 - [E2 파이썬 퀴즈 게임](https://github.com/datecoco/E2-python-quiz-game)
