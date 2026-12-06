@@ -1,0 +1,102 @@
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C3E50,100:C9A86C&height=220&section=header&text=Kyoung%20Nae%20Park&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Package%20Designer&descAlignY=55&descAlign=50" width="100%" />
+</div>
+
+<div align="center">
+
+<br/>
+
+### 💬 "저와 함께라면, 일하는 과정도 즐거울 거예요!"
+
+화장품 용기와 패키지를 선행 콘셉트부터 3D 모델링, 금형 협업, 인쇄·양산 감리까지 진행해 온 디자이너입니다.<br/>
+지금은 과기정통부 코디세이 AI 올인원 과정에서 디자인 업무에 AI를 활용하는 방법을 배우고 있습니다.
+
+</div>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/%EA%B2%BD%EB%82%B4-%EB%B0%95-612655313/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+</div>
+
+<br/>
+
+---
+
+## 📦 패키지 디자인
+
+화장품 용기·패키지 분야를 중심으로, 기획부터 금형 협업·양산 감리까지 맡아 왔습니다. (경력 14년 1개월)
+
+<div align="center">
+  <a href="https://datecoco.github.io/portfolio/"><img src="https://img.shields.io/badge/포트폴리오%20보기-Package%20Design%20Portfolio-2C3E50?style=for-the-badge"/></a>
+</div>
+
+### 🧭 Experiences
+
+<div align="center">
+
+| Period | Role & Organization | Description |
+|:---:|:---:|:---|
+| **2024.12 ~ 2026.09** | **삼화 개발팀 과장**<br/>*(패키지 디자인)* | • 화장품 용기 디자인 개발, 선행 패키지 기획·제안<br/>• 탈리다쿰(Talitha Kum) 쿠션 용기 디자인 모델링 및 금형 협의 |
+| **2021.10 ~ 2024.12** | **휴엠앤씨 상품기획 과장** | • 화장품 용기 소싱·개발<br/>• 양산 감리, 지식재산권 관리(특허 2건, 디자인 10건 이상 출원) |
+| **2019.11 ~ 2021.04** | **엠엘에스 디자인 대리** | • 신규 브랜드 패키지 시리즈 디자인(용기·단상자)<br/>• 3D 렌더링과 프로토타입으로 시안 검토 |
+| **2018.06 ~ 2019.06** | **코리아코스팩 디자인팀 대리** | • 럭셔리 브랜드 용기 디자인 프로젝트 주도<br/>• 친환경 소재 적용 패키지 디자인 개발 |
+| **2015.05 ~ 2017.05** | **꾸메화장품 디자인팀 대리** | • 신규 금형 개발(3D 모델링, 목업, 시사출)<br/>• 지기 구조 설계와 인쇄 데이터 작성 |
+| **2011.04 ~ 2013.07** | **보루네오가구 연구소 사원** | • 사무용 의자 개발과 금형 관리<br/>• 중역 의자 2013 굿디자인 선정 |
+| **2009.03 ~ 2011.02** | **삼양디자인 디자인기획팀 계장** | • 공공디자인(성화대, 성화봉, 벤치) 디자인 |
+
+</div>
+
+**학력** 산업디자인 학사, 국가평생교육진흥원 대학교 (2023.08 졸업) · 연암공업대학 산업디자인 (2009.02 졸업)
+
+**자격** 맞춤형화장품조제관리사 · 제품디자인산업기사 · 컬러리스트산업기사
+
+### 🎨 Design
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Illustrator-FF9A00?style=for-the-badge&logo=adobeillustrator&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Photoshop-31A8FF?style=for-the-badge&logo=adobephotoshop&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
+  <img src="https://img.shields.io/badge/InDesign-FF3366?style=for-the-badge&logo=adobeindesign&logoColor=white"/>
+</div>
+
+### 🧊 3D
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Rhinoceros-801010?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Fusion%20360-000000?style=for-the-badge&logo=autodesk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/KeyShot-1C1C1C?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/CREO-E74C3C?style=for-the-badge"/>
+</div>
+
+<br/>
+
+---
+
+## 💻 AI·코딩
+
+과기정통부 코디세이(Codyssey) AI 올인원 과정 2기를 수강 중이며, 디자인 실무에 AI를 활용하는 방법을 익히고 있습니다.
+
+### 🚀 진행 중인 프로젝트
+
+- **[보틀픽](https://bottlepick.co.kr)** — 국내 프리몰드 화장품 용기를 비교하고, 사진이나 키워드로 비슷한 용기를 찾아 주는 AI 이미지 검색 사이트 (비상업 베타)
+- **몽실봇** — 코디세이 4주 해커톤에서 만드는 걷는 AI 펫로봇
+
+### 📂 코디세이 실습 레포
+
+- [B3-1 AWS 배포](https://github.com/datecoco/B3-1-aws-deploy) — AWS VPC와 EC2로 웹서버 배포
+- [익명 고민봇](https://github.com/datecoco/anon-worry-bot) — 디스코드용 한국어 익명 고민봇
+- [B2-1 가계부 앱](https://github.com/datecoco/B2-1-budget-app)
+- [B1 자기소개 페이지](https://github.com/datecoco/B1-personal-introduction) · [사이트 보기](https://datecoco.github.io/B1-personal-introduction/)
+- [E2 파이썬 퀴즈 게임](https://github.com/datecoco/E2-python-quiz-game)
+- [E1 도커 실습](https://github.com/datecoco/E1-docker-practice)
+
+
+### 🛠 Tools
+
+학습 중인 도구입니다.
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
+</div>
