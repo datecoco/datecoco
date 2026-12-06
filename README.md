@@ -1,15 +1,13 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2C3E50,100:C9A86C&height=220&section=header&text=Kyoung%20Nae%20Park&fontSize=70&animation=fadeIn&fontAlignY=38&desc=Package%20Designer&descAlignY=55&descAlign=50" width="100%" />
-</div>
 
-<div align="center">
+# Kyoung Nae Park
 
 <br/>
 
 ### 💬 "저와 함께라면, 일하는 과정도 즐거울 거예요!"
 
 화장품 용기와 패키지를 선행 콘셉트부터 3D 모델링, 금형 협업, 인쇄·양산 감리까지 진행해 온 디자이너입니다.<br/>
-지금은 과기정통부 코디세이 AI 올인원 과정에서 디자인 업무에 AI를 활용하는 방법을 배우고 있습니다.
+지금은 과학기술정보통신부 코디세이 AI 올인원 과정에서 디자인 업무에 AI를 활용하는 방법을 배우고 있습니다.
 
 </div>
 
