@@ -109,8 +109,8 @@
 ### 🧊 3D
 
 <div align="center">
-  <img src="https://img.shields.io/badge/Rhinoceros-801010?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/Fusion%20360-000000?style=for-the-badge&logo=autodesk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Rhinoceros-801010?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/KeyShot-1C1C1C?style=for-the-badge"/>
   <img src="https://img.shields.io/badge/CREO-E74C3C?style=for-the-badge"/>
 </div>
