@@ -32,12 +32,12 @@
 
 ### 📂 코디세이 실습 레포
 
+- [E1 도커 실습](https://github.com/datecoco/E1-docker-practice)
+- [E2 파이썬 퀴즈 게임](https://github.com/datecoco/E2-python-quiz-game)
+- [B1 자기소개 페이지](https://github.com/datecoco/B1-personal-introduction) · [사이트 보기](https://datecoco.github.io/B1-personal-introduction/)
+- [B2-1 가계부 앱](https://github.com/datecoco/B2-1-budget-app)
 - [B3-1 AWS 배포](https://github.com/datecoco/B3-1-aws-deploy) — AWS VPC와 EC2로 웹서버 배포
 - [익명 고민봇](https://github.com/datecoco/anon-worry-bot) — 디스코드용 한국어 익명 고민봇
-- [B2-1 가계부 앱](https://github.com/datecoco/B2-1-budget-app)
-- [B1 자기소개 페이지](https://github.com/datecoco/B1-personal-introduction) · [사이트 보기](https://datecoco.github.io/B1-personal-introduction/)
-- [E2 파이썬 퀴즈 게임](https://github.com/datecoco/E2-python-quiz-game)
-- [E1 도커 실습](https://github.com/datecoco/E1-docker-practice)
 
 
 ### 🛠 Tools
