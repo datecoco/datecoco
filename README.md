@@ -21,6 +21,40 @@
 
 ---
 
+## 💻 AI·코딩
+
+과학기술정보통신부 코디세이(Codyssey) AI 올인원 과정 2기를 수강 중이며, 디자인 실무에 AI를 활용하는 방법을 익히고 있습니다.
+
+### 🚀 진행 중인 프로젝트
+
+- **[보틀픽](https://bottlepick.co.kr)** — 국내 프리몰드 화장품 용기를 비교하고, 사진이나 키워드로 비슷한 용기를 찾아 주는 AI 이미지 검색 사이트 (비상업 베타)
+- **몽실봇** — 코디세이 4주 해커톤에서 만드는 걷는 AI 펫로봇
+
+### 📂 코디세이 실습 레포
+
+- [B3-1 AWS 배포](https://github.com/datecoco/B3-1-aws-deploy) — AWS VPC와 EC2로 웹서버 배포
+- [익명 고민봇](https://github.com/datecoco/anon-worry-bot) — 디스코드용 한국어 익명 고민봇
+- [B2-1 가계부 앱](https://github.com/datecoco/B2-1-budget-app)
+- [B1 자기소개 페이지](https://github.com/datecoco/B1-personal-introduction) · [사이트 보기](https://datecoco.github.io/B1-personal-introduction/)
+- [E2 파이썬 퀴즈 게임](https://github.com/datecoco/E2-python-quiz-game)
+- [E1 도커 실습](https://github.com/datecoco/E1-docker-practice)
+
+
+### 🛠 Tools
+
+학습 중인 도구입니다.
+
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
+</div>
+
+<br/>
+
+---
+
 ## 📦 패키지 디자인
 
 화장품 용기·패키지 분야를 중심으로, 기획부터 금형 협업·양산 감리까지 맡아 왔습니다. (경력 14년 1개월)
@@ -67,36 +101,3 @@
   <img src="https://img.shields.io/badge/CREO-E74C3C?style=for-the-badge"/>
 </div>
 
-<br/>
-
----
-
-## 💻 AI·코딩
-
-과기정통부 코디세이(Codyssey) AI 올인원 과정 2기를 수강 중이며, 디자인 실무에 AI를 활용하는 방법을 익히고 있습니다.
-
-### 🚀 진행 중인 프로젝트
-
-- **[보틀픽](https://bottlepick.co.kr)** — 국내 프리몰드 화장품 용기를 비교하고, 사진이나 키워드로 비슷한 용기를 찾아 주는 AI 이미지 검색 사이트 (비상업 베타)
-- **몽실봇** — 코디세이 4주 해커톤에서 만드는 걷는 AI 펫로봇
-
-### 📂 코디세이 실습 레포
-
-- [B3-1 AWS 배포](https://github.com/datecoco/B3-1-aws-deploy) — AWS VPC와 EC2로 웹서버 배포
-- [익명 고민봇](https://github.com/datecoco/anon-worry-bot) — 디스코드용 한국어 익명 고민봇
-- [B2-1 가계부 앱](https://github.com/datecoco/B2-1-budget-app)
-- [B1 자기소개 페이지](https://github.com/datecoco/B1-personal-introduction) · [사이트 보기](https://datecoco.github.io/B1-personal-introduction/)
-- [E2 파이썬 퀴즈 게임](https://github.com/datecoco/E2-python-quiz-game)
-- [E1 도커 실습](https://github.com/datecoco/E1-docker-practice)
-
-
-### 🛠 Tools
-
-학습 중인 도구입니다.
-
-<div align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Notion-000000?style=for-the-badge&logo=notion&logoColor=white"/>
-</div>
