@@ -33,7 +33,7 @@
 - **코디세이 AI 해커톤 2026 본선 진출 (상위 10팀)** · 2026.10.30 ~ 11.02, 팀 자이언트킬러
   - **머꼬**: 부모님 폰에 온 수상한 문자·전화를 AI가 분석해 위험 여부를 쉬운 말로 알려 주는 안드로이드 앱
   - 서비스 기획, 앱 UI/UX 디자인, 발표 자료와 본선 발표 담당
-  - [해커톤 레포지토리](https://github.com/datecoco/26codyssey_hackerton) · [시연 영상](https://datecoco.github.io/portfolio/meokko/video.html)
+  - [해커톤 레포지토리](https://github.com/datecoco/26codyssey_hackerton) · [시연 영상](https://datecoco.github.io/portfolio/meokko/video.html) · [발표 자료](https://datecoco.github.io/portfolio/meokko/)
 
 ### 📂 코디세이 실습 레포지토리
 
