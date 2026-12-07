@@ -111,6 +111,6 @@
 <div align="center">
   <img src="https://img.shields.io/badge/Fusion%20360-000000?style=for-the-badge&logo=autodesk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Rhinoceros-801010?style=for-the-badge&logo=rhinoceros&logoColor=white"/>
-  <img src="https://img.shields.io/badge/KeyShot-1C1C1C?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjMDAwIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBmaWxsPSIjMDAwIiBkPSJNOC4yIDcuMmE2LjggNi44IDAgMCAwIDkgOS40IDcuMiA3LjIgMCAxIDEtOS05LjR6Ii8%2BPGNpcmNsZSBjeD0iOSIgY3k9IjkiIHI9IjEuNCIgZmlsbD0iIzAwMCIvPjwvc3ZnPg%3D%3D&logoColor=white"/>
+  <img src="https://img.shields.io/badge/KeyShot-1C1C1C?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPGNpcmNsZSBjeD0iMTIiIGN5PSIxMiIgcj0iOSIgZmlsbD0ibm9uZSIgc3Ryb2tlPSIjZmZmIiBzdHJva2Utd2lkdGg9IjIiLz48cGF0aCBmaWxsPSIjZmZmIiBkPSJNOC4yIDcuMmE2LjggNi44IDAgMCAwIDkgOS40IDcuMiA3LjIgMCAxIDEtOS05LjR6Ii8%2BPGNpcmNsZSBjeD0iOSIgY3k9IjkiIHI9IjEuNCIgZmlsbD0iI2ZmZiIvPjwvc3ZnPg%3D%3D&logoColor=white"/>
   <img src="https://img.shields.io/badge/CREO-E74C3C?style=for-the-badge&logo=data%3Aimage/svg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iIzAwMCIgZD0iTTEyIDMuMkE4LjggOC44IDAgMSAwIDIwLjUgMTJoLTMuMUE1LjcgNS43IDAgMSAxIDEyIDYuM1YzLjJ6Ii8%2BPC9zdmc%2B&logoColor=white"/>
 </div>
