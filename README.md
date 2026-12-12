@@ -118,5 +118,5 @@
 <br/>
 
 <div align="center">
-  [![gitanimals](https://render.gitanimals.org/farms/datecoco)](https://github.com/devxb/gitanimals)
+  <a href="https://github.com/devxb/gitanimals"><img src="https://render.gitanimals.org/farms/datecoco" alt="gitanimals"></a>
 </div>
